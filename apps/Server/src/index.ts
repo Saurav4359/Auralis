@@ -1,6 +1,7 @@
 import express from  "express";
+import type { Request, Response } from "express";
 const app = express();
 
-app.get("/",(req,res)=> {
-    req.send("Server running")
+app.get("/",(req : Request,res : Response)=> {
+   res.send("Server is running");
 })
